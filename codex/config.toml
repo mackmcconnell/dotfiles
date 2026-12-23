@@ -1,4 +1,4 @@
-model = "gpt-6.2-sol"
+model = "gpt-6.3-astra"
 model_reasoning_effort = "medium"
 
 notify = ["/Users/davidmcconnell/.codex/computer-use/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient", "turn-ended"]
@@ -64,6 +64,9 @@ enabled = true
 enabled = true
 
 [plugins."chrome@openai-bundled"]
+enabled = true
+
+[plugins."plan@openai-bundled"]
 enabled = true
 
 [projects."/Users/davidmcconnell/code/aigency"]
@@ -456,6 +459,12 @@ trust_level = "trusted"
 [projects."/Users/davidmcconnell/code/baby-radio"]
 trust_level = "trusted"
 
+[projects."/Users/davidmcconnell/code/prompt-dadi"]
+trust_level = "trusted"
+
+[projects."/Users/davidmcconnell/Documents/ChatGPT/Factories"]
+trust_level = "trusted"
+
 [desktop]
 ambient-suggestions-enabled = false
 appearanceLightCodeThemeId = "solarized"
@@ -531,8 +540,8 @@ NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = ""
 NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = ""
 NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE = ""
 BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
-BROWSER_USE_CODEX_APP_VERSION = "26.1212.21740"
-NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/davidmcconnell/.codex/plugins/cache/openai-bundled/browser/26.1212.21740/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
+BROWSER_USE_CODEX_APP_VERSION = "26.1215.61830"
+NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/davidmcconnell/.codex/plugins/cache/openai-bundled/browser/26.1215.61830/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
 SKY_CUA_SERVICE_PATH = "/Users/davidmcconnell/.codex/computer-use/Codex Computer Use.app"
 CODEX_CLI_PATH = "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
 NODE_REPL_LAZY_TRUSTED_WORKER = "0"

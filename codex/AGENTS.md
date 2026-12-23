@@ -30,6 +30,7 @@ I keep my work and personal workspaces separate.
 - "Work workspace" is in `~/code/aigency` folder
 - "Personal workspace" is in `~/code/mack_os`
 - Only use files within the selected workspace for the duration of the conversation unless explicitly told otherwise.
+- When working in `~/code/prompt-dadi`, treat that repo as its own workspace. You may edit files, build, and test there. For requested app changes, you may also install, update, restart, and verify `~/Applications/Prompt Dadi.app` without separate confirmation.
 
 ## Tasks and projects
 
