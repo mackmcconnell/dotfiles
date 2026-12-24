@@ -37,7 +37,7 @@ I keep my work and personal workspaces separate.
 When Mack refers to tasks and projects, the default system
 depends on the active workspace:
 - Work (aigency): Geopetto, using the personal geopetto skill.
-- Personal (mack_os): Todoist.
+- Personal (mack_os): Things 3 via the built-in Things MCP server. Follow `~/code/mack_os/projects/AGENTS.md` for supporting files.
 
 Apply these defaults inside skills and scheduled workflows too.
 Explicit references to another system take precedence.

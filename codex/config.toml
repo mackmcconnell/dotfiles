@@ -573,9 +573,6 @@ approval_mode = "approve"
 [apps.connector_947e0d954944416db111db556030eea6.tools."google_calendar.create_event"]
 approval_mode = "approve"
 
-[apps.asdk_app_6943b73823548191a9f9216c6790c453.tools."todoist_to_do_list_calendar.update-projects"]
-approval_mode = "approve"
-
 [hooks.state."/Users/davidmcconnell/code/aigency/.codex/hooks.json:session_start:0:0"]
 trusted_hash = "sha256:a100c150b56865f5cea61f1adfa5d0b6c38a39ec398151441f7443a0fab82c47"
 
@@ -585,3 +582,11 @@ trusted_hash = "sha256:8b7a620a95315a90cfbf58c99a02896baab7844bf328ab1fd6b29c1ea
 [memories]
 generate_memories = false
 use_memories = false
+
+[mcp_servers.things]
+command = "/Applications/Things3.app/Contents/MacOS/thingscli"
+args = ["mcp"]
+disabled_tools = ["DeleteItems", "SetSettings"]
+
+[apps.asdk_app_6943b73823548191a9f9216c6790c453]
+enabled = false
